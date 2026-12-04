@@ -1,4 +1,4 @@
-# Hi, I'm WisperGatis 👋
+# Blegh
 
 ## 💻 Top Languages
 
@@ -18,5 +18,6 @@ _Updated 2026-12-04 from public and private repos._
 <!-- LANG-STATS:END -->
 
 ## 📫 Find me
+Kofi: https://ko-fi.com/wisp17078
 
-Add your links here!
+
