@@ -5,14 +5,14 @@
 <!-- LANG-STATS:START -->
 | Language | Share | |
 | :-- | --: | :-- |
-| HTML | 41.61% | `████████` |
-| JavaScript | 22.42% | `████` |
-| CSS | 17.93% | `████` |
-| Nix | 9.94% | `██` |
-| Shell | 2.53% | `█` |
-| Python | 2.27% | `█` |
-| Lua | 2.08% | `█` |
-| C++ | 0.54% | `█` |
+| Nix | 31.59% | `██████` |
+| CSS | 17.33% | `███` |
+| JavaScript | 14.35% | `███` |
+| HTML | 11.60% | `██` |
+| Shell | 8.06% | `██` |
+| Python | 7.20% | `█` |
+| Lua | 6.61% | `█` |
+| C++ | 1.73% | `█` |
 
 _Updated 2026-12-04 from public and private repos._
 <!-- LANG-STATS:END -->
