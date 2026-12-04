@@ -5,14 +5,14 @@
 <!-- LANG-STATS:START -->
 | Language | Share | |
 | :-- | --: | :-- |
-| C# | 90.81% | `██████████████████` |
-| GLSL | 3.30% | `█` |
-| HTML | 1.88% | `█` |
-| C | 1.02% | `█` |
-| JavaScript | 1.01% | `█` |
-| CSS | 0.81% | `█` |
-| Nix | 0.45% | `█` |
-| HLSL | 0.23% | `█` |
+| HTML | 41.61% | `████████` |
+| JavaScript | 22.42% | `████` |
+| CSS | 17.93% | `████` |
+| Nix | 9.94% | `██` |
+| Shell | 2.53% | `█` |
+| Python | 2.27% | `█` |
+| Lua | 2.08% | `█` |
+| C++ | 0.54% | `█` |
 
 _Updated 2026-12-04 from public and private repos._
 <!-- LANG-STATS:END -->
