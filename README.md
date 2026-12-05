@@ -17,6 +17,18 @@ I do Nix stuff and some other projects. I'm pretty much mostly a Linux enjoyer i
 | Lua | 5.90% | `█` |
 
 _Updated 2026-12-04 from public and private repos._
+
+🩷🩷🩷🩷🩷🩷🩷🩷🩷🩷🩷
+🩷🤍🤍🤍🤍🤍🤍🤍🤍🤍🩷
+🩷🤍🖤🤍🤍🖤🖤🖤🖤🤍🩷
+🩷🤍🖤🤍🤍🖤🤍🤍🤍🤍🩷
+🩷🤍🖤🤍🤍🖤🤍🤍🤍🤍🩷
+🩷🤍🖤🖤🖤🖤🖤🖤🖤🤍🩷
+🩷🤍🤍🤍🤍🖤🤍🤍🖤🤍🩷
+🩷🤍🤍🤍🤍🖤🤍🤍🖤🤍🩷
+🩷🤍🖤🖤🖤🖤🤍🤍🖤🤍🩷
+🩷🤍🤍🤍🤍🤍🤍🤍🤍🤍🩷
+🩷🩷🩷🩷🩷🩷🩷🩷🩷🩷🩷
 <!-- LANG-STATS:END -->
 
 ## 📫 Find me
