@@ -2,18 +2,6 @@
 
 I do Nix stuff and some other projects. I'm pretty much mostly a Linux enjoyer in here with some shade of other tools.
 
-🩷🩷🩷🩷🩷🩷🩷🩷🩷🩷🩷
-🩷🤍🤍🤍🤍🤍🤍🤍🤍🤍🩷
-🩷🤍🖤🤍🤍🖤🖤🖤🖤🤍🩷
-🩷🤍🖤🤍🤍🖤🤍🤍🤍🤍🩷
-🩷🤍🖤🤍🤍🖤🤍🤍🤍🤍🩷
-🩷🤍🖤🖤🖤🖤🖤🖤🖤🤍🩷
-🩷🤍🤍🤍🤍🖤🤍🤍🖤🤍🩷
-🩷🤍🤍🤍🤍🖤🤍🤍🖤🤍🩷
-🩷🤍🖤🖤🖤🖤🤍🤍🖤🤍🩷
-🩷🤍🤍🤍🤍🤍🤍🤍🤍🤍🩷
-🩷🩷🩷🩷🩷🩷🩷🩷🩷🩷🩷
-
 ## 💻 Top Languages
 
 <!-- LANG-STATS:START -->
