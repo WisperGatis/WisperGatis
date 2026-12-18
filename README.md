@@ -7,8 +7,8 @@ I do Nix stuff and some other projects. I'm pretty much mostly a Linux enjoyer i
 <!-- LANG-STATS:START -->
 | Language | Share | |
 | :-- | --: | :-- |
-| Rust | 79.21% | `████████████████` |
-| Nix | 10.55% | `██` |
+| Rust | 79.18% | `████████████████` |
+| Nix | 10.58% | `██` |
 | Shell | 2.49% | `█` |
 | Python | 2.21% | `█` |
 | Lua | 2.04% | `█` |
@@ -16,7 +16,7 @@ I do Nix stuff and some other projects. I'm pretty much mostly a Linux enjoyer i
 | JavaScript | 1.19% | `█` |
 | C++ | 0.53% | `█` |
 
-_Updated 2026-12-17 from public and private repos._
+_Updated 2026-12-18 from public and private repos._
 <!-- LANG-STATS:END -->
 
 ## 📫 Find me
