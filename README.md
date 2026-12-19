@@ -7,16 +7,16 @@ I do Nix stuff and some other projects. I'm pretty much mostly a Linux enjoyer i
 <!-- LANG-STATS:START -->
 | Language | Share | |
 | :-- | --: | :-- |
-| Rust | 79.18% | `████████████████` |
-| Nix | 10.58% | `██` |
-| Shell | 2.49% | `█` |
-| Python | 2.21% | `█` |
+| Rust | 79.14% | `████████████████` |
+| Nix | 10.62% | `██` |
+| Shell | 2.48% | `█` |
+| Python | 2.20% | `█` |
 | Lua | 2.04% | `█` |
 | CSS | 1.21% | `█` |
 | JavaScript | 1.19% | `█` |
 | C++ | 0.53% | `█` |
 
-_Updated 2026-12-18 from public and private repos._
+_Updated 2026-12-19 from public and private repos._
 <!-- LANG-STATS:END -->
 
 ## 📫 Find me
