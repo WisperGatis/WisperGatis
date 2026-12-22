@@ -16,7 +16,7 @@ I do Nix stuff and some other projects. I'm pretty much mostly a Linux enjoyer i
 | JavaScript | 1.16% | `█` |
 | C++ | 0.52% | `█` |
 
-_Updated 2026-12-21 from public and private repos._
+_Updated 2026-12-22 from public and private repos._
 <!-- LANG-STATS:END -->
 
 ## 📫 Find me
